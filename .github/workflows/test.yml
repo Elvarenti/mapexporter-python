@@ -10,9 +10,8 @@ jobs:
         python: ["3.9", "3.10", "3.11", "3.12", "3.13", "3.14"]
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python }}
-      - run: python -m unittest discover -s tests -v
+      - uses: astral-sh/setup-uv@v6
+      # uv provides every Python version on any runner image; setup-python has no 3.9 build for newer Ubuntu images.
+      - run: uv run --no-project --python ${{ matrix.python }} python -m unittest discover -s tests -v
         env:
           PYTHONPATH: src
