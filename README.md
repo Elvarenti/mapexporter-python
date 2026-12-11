@@ -117,7 +117,7 @@ All of them derive from `MapExporterError`. Your API key is never included in an
 - [How to scrape Google Maps with Python](https://mapexporter.app/guides/scrape-google-maps-python/): step-by-step guide with pagination, CSV and troubleshooting
 - [Google Maps Scraper API](https://mapexporter.app/google-maps-scraper-api/) and its [OpenAPI description](https://mapexporter.app/openapi.json)
 - [Google Maps Reviews Scraper API](https://mapexporter.app/google-maps-reviews-scraper-api/) · [Google Maps Photos API](https://mapexporter.app/google-maps-photos-api/)
-- [google-maps-scraper-examples](https://github.com/Elvarenti/google-maps-scraper-examples): more Python and Node.js examples, n8n and MCP client setup
+- [google-maps-scraper-examples](https://github.com/Elvarenti/google-maps-scraper-examples): standard-library Python and Node.js scripts, plus MCP setup for Claude Code, Cursor, VS Code and Codex
 
 ## Development
 
