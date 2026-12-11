@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mapexporter"
+dynamic = ["version"]
+description = "Official Python SDK & CLI for MapExporter — Google Maps Scraper API for business leads, emails, reviews, and photos."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "MapExporter", email = "support@mapexporter.app" }]
+keywords = ["google-maps", "google-maps-scraper", "lead-generation", "reviews-scraper", "places-api", "mcp", "mapexporter"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Office/Business",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://mapexporter.app/google-maps-scraper-api/"
+Documentation = "https://mapexporter.app/guides/scrape-google-maps-python/"
+"API Pricing" = "https://mapexporter.app/pricing/#api"
+"MCP Server" = "https://mapexporter.app/google-maps-scraper-mcp/"
+Source = "https://github.com/Elvarenti/mapexporter-python"
+Issues = "https://github.com/Elvarenti/mapexporter-python/issues"
+
+[project.scripts]
+mapexporter = "mapexporter.cli:main"
+
+[tool.hatch.version]
+path = "src/mapexporter/_version.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE", "pyproject.toml"]
