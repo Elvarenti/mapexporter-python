@@ -29,7 +29,7 @@ Sign in and create a key (it starts with `maps_`) on the [API dashboard](https:/
 export MAPEXPORTER_API_KEY=maps_your_key
 ```
 
-The Free plan includes **20 requests per month**, no credit card required. Each successful `search_places`, `list_reviews` or `list_photos` call uses one request, however many places, reviews or photos it returns. **Failed calls and errors are not counted.** Larger plans are on the [API pricing page](https://mapexporter.app/pricing/#api).
+The Free plan includes **100 requests per month**, no credit card required. Each successful `search_places`, `list_reviews` or `list_photos` call uses one request, however many places, reviews or photos it returns. **Failed calls and errors are not counted.** Larger plans are on the [API pricing page](https://mapexporter.app/pricing/#api).
 
 ## Search places and export leads to CSV
 
